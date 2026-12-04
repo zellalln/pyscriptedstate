@@ -21,31 +21,16 @@ void reverse_digits() {
     (void)reversed;
 }
 
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
-void integer_power() {
-    int base = 2, exp = 8;
-    int power = 1;
-    for (int i = 0; i < exp; ++i) power *= base;
-    (void)power;
-}
-
 extern "C" int silver_bridge();
-extern "C" void calm_meadow();
-extern "C" void serene_grove();
-extern "C" void calm_lantern();
+extern "C" void lucid_compass();
+extern "C" void silver_lantern();
+extern "C" void cobalt_maple();
 
 int main() {
     count_bits();
     reverse_digits();
-    cube_value();
-    integer_power();
-    calm_meadow();
-    serene_grove();
-    calm_lantern();
+    lucid_compass();
+    silver_lantern();
+    cobalt_maple();
     return silver_bridge();
 }
